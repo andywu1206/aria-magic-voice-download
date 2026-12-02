@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "channel": "free-website",
-  "versionName": "20.124",
-  "versionCode": 200124,
-  "releasedAt": "2026-12-01T16:15:00+08:00",
-  "fileName": "Aria Magic Voice v20.124.exe",
-  "sizeBytes": 22274048,
-  "sha256": "78457c9e68dd4d039d03d7706a87d57a7028b306bee91848d14d723146935f53",
-  "downloadUrl": "https://downloads.ariamagicvoice.com/releases/aria/windows/20.124/Aria.Magic.Voice.v20.124.exe",
-  "githubFallbackUrl": "https://github.com/andywu1206/aria-magic-voice-download/releases/download/aria-windows-v20.124-free/Aria.Magic.Voice.v20.124.exe",
+  "versionName": "20.125",
+  "versionCode": 200125,
+  "releasedAt": "2026-12-02T17:50:00+08:00",
+  "fileName": "Aria Magic Voice v20.125.exe",
+  "sizeBytes": 22269952,
+  "sha256": "51e4502b30207437159bbcb99d6da8486c48bb11a93881501a4f8fdb96942ac8",
+  "downloadUrl": "https://downloads.ariamagicvoice.com/releases/aria/windows/20.125/Aria.Magic.Voice.v20.125.exe",
+  "githubFallbackUrl": "https://github.com/andywu1206/aria-magic-voice-download/releases/download/aria-windows-v20.125-free/Aria.Magic.Voice.v20.125.exe",
   "storeUrl": "https://apps.microsoft.com/detail/9NMW7BL4V6N3",
   "minWindows": "Windows 10 / 11 (x64 & ARM64 Universal)"
 }
