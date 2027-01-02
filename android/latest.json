@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "channel": "free-website",
-  "versionName": "10.798",
-  "versionCode": 100800,
-  "releasedAt": "2027-01-01T07:28:00+08:00",
-  "fileName": "AriaInputMethod-Android-v10.798.apk",
+  "versionName": "10.800",
+  "versionCode": 100802,
+  "releasedAt": "2027-01-02T11:56:00+08:00",
+  "fileName": "AriaInputMethod-Android-v10.800.apk",
   "sizeBytes": 217216096,
-  "sha256": "fc39f16064124c602420adbfae8eed709dceb4cfd18dfaa2faec14169c0f0c58",
-  "downloadUrl": "https://downloads.ariamagicvoice.com/releases/aria/android/10.798/AriaInputMethod-Android-v10.798.apk",
-  "githubFallbackUrl": "https://github.com/andywu1206/aria-magic-voice-download/releases/download/aria-android-v10.798-free/AriaInputMethod-Android-v10.798.apk",
+  "sha256": "2b7aa2e547063bd5b68d4a43cd22da9c7ef2a5ee90048c6844920a9fbdab5376",
+  "downloadUrl": "https://downloads.ariamagicvoice.com/releases/aria/android/10.800/AriaInputMethod-Android-v10.800.apk",
+  "githubFallbackUrl": "https://github.com/andywu1206/aria-magic-voice-download/releases/download/aria-android-v10.800-free/AriaInputMethod-Android-v10.800.apk",
   "minAndroid": "8.0 (API 26)"
 }
